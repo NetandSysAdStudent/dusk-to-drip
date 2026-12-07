@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dusk to Drip | Specialty Coffee &amp; Evening Brews</title>
+  <!-- Update .png below if your logo is .jpg or .jpeg -->
+  <link rel="icon" type="image/png" href="images/dusk to drip.png" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand">
+        <!-- Update .png below if your logo is .jpg or .jpeg -->
+        <img src="images/dusk to drip.jpg" alt="Dusk to Drip Logo" class="brand-logo" />
+        <span class="brand-text">Dusk <span>to</span> Drip</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">Our Craft</a>
+        <a href="#menu">Menu</a>
+        <a href="#experience">Atmosphere</a>
+        <a href="#visit">Visit Us</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-primary" id="openOrderBtn">Reserve / Order</button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <img src="images/coffee counter 2.jpg" alt="Dusk to Drip Espresso Bar" class="hero-bg" />
+    <div class="container hero-content">
+      <span class="badge">Roasted Daily &bull; Open Until Midnight</span>
+      <h1>From Golden Dusk to the Last Slow Drip.</h1>
+      <p>
+        Handcrafted espresso, velvety cold brews, and warm artisanal bakes in an intimate evening lounge built for deep conversations and late-night focus.
+      </p>
+      <div class="hero-buttons">
+        <a href="#menu" class="btn btn-primary">Explore the Menu</a>
+        <a href="#about" class="btn btn-outline">Discover Our Story</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / Craft Section -->
+  <section class="section about" id="about">
+    <div class="container about-grid">
+      <div class="about-images">
+        <img src="images/coffee beans with grinder.jpg" alt="Freshly ground specialty coffee beans" class="about-img-main" />
+        <img src="images/barista 2.jpg" alt="Barista pulling an espresso shot" class="about-img-accent" />
+      </div>
+      <div class="about-text">
+        <span class="section-tag">Our Craft</span>
+        <h2>Precision Extraction Meets Twilight Warmth</h2>
+        <p>
+          At <strong>Dusk to Drip</strong>, we bridge the energy of the afternoon rush with the calm of the evening wind-down. Every batch is small-batch roasted and dialed in by our baristas for balanced sweetness, rich crema, and zero bitterness.
+        </p>
+        <div class="stats-row">
+          <div class="stat-item">
+            <h3>100%</h3>
+            <p>Single-Origin Arabica</p>
+          </div>
+          <div class="stat-item">
+            <h3>18 hrs</h3>
+            <p>Slow-Steeped Cold Drip</p>
+          </div>
+          <div class="stat-item">
+            <h3>12 AM</h3>
+            <p>Late-Night Lounge Hours</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section class="section menu-section" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Curated Menu</span>
+        <h2>Signature Pours &amp; Pairings</h2>
+        <p>Filter by your mood—whether you crave a bold hot espresso, an iced signature blend, or a fresh bakery pairing.</p>
+      </div>
+
+      <!-- Category Filter Buttons -->
+      <div class="filter-bar" role="tablist">
+        <button class="filter-btn active" data-filter="all">All Offerings</button>
+        <button class="filter-btn" data-filter="hot">Hot Espresso</button>
+        <button class="filter-btn" data-filter="cold">Iced &amp; Blended</button>
+        <button class="filter-btn" data-filter="non-coffee">Tea &amp; Refreshers</button>
+        <button class="filter-btn" data-filter="food">Bakery &amp; Bites</button>
+      </div>
+
+      <!-- Menu Cards Grid -->
+      <div class="menu-grid" id="menuGrid">
+        <!-- Hot Espresso -->
+        <article class="menu-card" data-category="hot">
+          <div class="card-img-wrap">
+            <img src="images/espresso 1.jpeg" alt="Dusk Signature Espresso" />
+            <span class="card-tag">House Roast</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Dusk Double Espresso</h3>
+              <span class="price">&#8369;120</span>
+            </div>
+            <p>Rich dark chocolate and toasted hazelnut notes pulled with a velvety golden crema.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="hot">
+          <div class="card-img-wrap">
+            <img src="images/cortado.jpeg" alt="Velvet Cortado" />
+            <span class="card-tag">Barista Pick</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Velvet Cortado</h3>
+              <span class="price">&#8369;145</span>
+            </div>
+            <p>Equal parts ristretto espresso and silky steamed milk for a bold yet balanced cup.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="hot">
+          <div class="card-img-wrap">
+            <img src="images/cafe mocha hot.jpeg" alt="Hot Cafe Mocha" />
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Twilight Caff&egrave; Mocha</h3>
+              <span class="price">&#8369;165</span>
+            </div>
+            <p>Artisanal dark cacao melted into freshly pulled espresso and topped with micro-foam.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="hot">
+          <div class="card-img-wrap">
+            <img src="images/black coffee.jpeg" alt="Pour-Over Black Coffee" />
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Single-Origin Pour Over</h3>
+              <span class="price">&#8369;150</span>
+            </div>
+            <p>Hand-poured filter coffee highlighting bright citrus aromatics and a clean finish.</p>
+          </div>
+        </article>
+
+        <!-- Cold & Blended -->
+        <article class="menu-card" data-category="cold">
+          <div class="card-img-wrap">
+            <img src="images/caramel macchiato.jpeg" alt="Iced Caramel Macchiato" />
+            <span class="card-tag">Best Seller</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Salted Caramel Macchiato</h3>
+              <span class="price">&#8369;175</span>
+            </div>
+            <p>Chilled milk layered with full-bodied espresso and house-made amber caramel drizzle.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="cold">
+          <div class="card-img-wrap">
+            <img src="images/cafe mocha cold.jpg" alt="Iced Cafe Mocha" />
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Iced Midnight Mocha</h3>
+              <span class="price">&#8369;175</span>
+            </div>
+            <p>Double espresso shaken over ice with Belgian cocoa and cold velvety milk.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="cold">
+          <div class="card-img-wrap">
+            <img src="images/cold coffee.jpg" alt="18-Hour Slow Drip Cold Brew" />
+            <span class="card-tag">Signature</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>18-Hour Slow Cold Drip</h3>
+              <span class="price">&#8369;160</span>
+            </div>
+            <p>Steeped drop-by-drop overnight for ultra-smooth body and natural sweetness.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="cold">
+          <div class="card-img-wrap">
+            <img src="images/frap drinks.jpg" alt="Blended Frappe Trio" />
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Dusk Ice-Blended Frapp&eacute;</h3>
+              <span class="price">&#8369;185</span>
+            </div>
+            <p>Creamy ice-blended espresso topped with whipped cream and cocoa dusting.</p>
+          </div>
+        </article>
+
+        <!-- Tea & Refreshers -->
+        <article class="menu-card" data-category="non-coffee">
+          <div class="card-img-wrap">
+            <img src="images/matcha latte cold.jpg" alt="Iced Ceremonial Matcha Latte" />
+            <span class="card-tag">Uji Matcha</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Iced Ceremonial Matcha</h3>
+              <span class="price">&#8369;175</span>
+            </div>
+            <p>Stone-ground Japanese green tea whisked to order over cold creamy milk.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="non-coffee">
+          <div class="card-img-wrap">
+            <img src="images/tea.jpeg" alt="Artisanal Loose Leaf Tea" />
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Spiced Chamomile &amp; Earl Grey</h3>
+              <span class="price">&#8369;130</span>
+            </div>
+            <p>Soothing whole-leaf botanical infusions brewed to the ideal temperature.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="non-coffee">
+          <div class="card-img-wrap">
+            <img src="images/orange juice.jpeg" alt="Freshly Squeezed Orange Juice" />
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Sunburst Fresh Orange</h3>
+              <span class="price">&#8369;135</span>
+            </div>
+            <p>100% cold-pressed Valencia oranges served chilled with zero added sugar.</p>
+          </div>
+        </article>
+
+        <!-- Bakery & Bites -->
+        <article class="menu-card" data-category="food">
+          <div class="card-img-wrap">
+            <img src="images/coffee and bread.jpg" alt="Artisanal Sourdough and Pastries" />
+            <span class="card-tag">Freshly Baked</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Warm Brioche &amp; Cultured Butter</h3>
+              <span class="price">&#8369;140</span>
+            </div>
+            <p>Golden-crusted house loaf served warm with whipped sea-salt butter.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Atmosphere / Gallery Section -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">The Space</span>
+        <h2>Designed for Study Sessions &amp; Slow Evenings</h2>
+        <p>High-speed fiber Wi-Fi, warm timber counters, and cozy corners made for work, study, or catching up with friends.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item gallery-large">
+          <img src="images/coffee shop wood bar.jpeg" alt="Warm wooden coffee bar interior" />
+          <div class="gallery-caption">The Main Timber Pour-Over Bar</div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/coffee and notes.jpg" alt="Studying with coffee and notebook" />
+          <div class="gallery-caption">Quiet Study &amp; Work Corners</div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/coffee and friends 2.jpeg" alt="Friends enjoying coffee together" />
+          <div class="gallery-caption">Evening Hangouts &amp; Conversations</div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/coffee art.jpeg" alt="Latte art pour" />
+          <div class="gallery-caption">Crafted by Passionate Baristas</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visit / Footer Section -->
+  <footer class="footer" id="visit">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <!-- Update .png below if your logo is .jpg or .jpeg -->
+          <img src="images/dusk to drip.jpg" alt="Dusk to Drip Logo" class="brand-logo footer-logo" />
+          <span class="brand-text">Dusk <span>to</span> Drip</span>
+        </a>
+        <p>Specialty coffeehouse &amp; evening lounge. Roasted with care, poured with precision.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Opening Hours</h4>
+        <p>Monday &ndash; Thursday: 10:00 AM &ndash; 11:00 PM</p>
+        <p>Friday &ndash; Sunday: 10:00 AM &ndash; 12:00 Midnight</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Location &amp; Contact</h4>
+        <p>88 Twilight Avenue, Suite 2B</p>
+        <p>hello@dusktodrip.cafe</p>
+        <p>+63 (02) 8555-0194</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Dusk to Drip Coffee Co. &bull; WEBSVR Project Deployment</p>
+    </div>
+  </footer>
+
+  <!-- Interactive Table Reservation / Pickup Modal -->
+  <div class="modal-backdrop" id="orderModal" aria-hidden="true">
+    <div class="modal-box">
+      <button class="modal-close" id="closeModalBtn" aria-label="Close modal">&times;</button>
+      <span class="section-tag">Quick Request</span>
+      <h3>Reserve a Table or Pre-Order</h3>
+      <p class="modal-sub">Skip the queue or save a cozy table with power outlets for your evening session.</p>
+      <form id="reservationForm">
+        <div class="form-group">
+          <label for="guestName">Your Name</label>
+          <input type="text" id="guestName" placeholder="e.g., Alex Rivera" required />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="visitType">Request Type</label>
+            <select id="visitType">
+              <option value="Table for 2 (Study/Work)">Table for 2 (Study/Work)</option>
+              <option value="Group Table (4-6 Pax)">Group Table (4-6 Pax)</option>
+              <option value="Express Pickup Order">Express Pickup Order</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="visitTime">Preferred Time</label>
+            <input type="time" id="visitTime" value="18:30" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="drinkNote">Favorite Drink / Notes</label>
+          <input type="text" id="drinkNote" placeholder="e.g., 2 Iced Caramel Macchiatos, window seat" />
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Confirm Request</button>
+      </form>
+      <div class="form-feedback" id="formFeedback"></div>
+    </div>
+  </div>
+
+  <script>
+    // Mobile Menu Toggle
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("open");
+    });
+
+    // Close mobile menu when clicking a link
+    navLinks.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => navLinks.classList.remove("open"));
+    });
+
+    // Menu Category Filtering
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const menuCards = document.querySelectorAll(".menu-card");
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        filterButtons.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+
+        const category = btn.getAttribute("data-filter");
+        menuCards.forEach(card => {
+          if (category === "all" || card.getAttribute("data-category") === category) {
+            card.style.display = "flex";
+          } else {
+            card.style.display = "none";
+          }
+        });
+      });
+    });
+
+    // Modal Open/Close Logic
+    const orderModal = document.getElementById("orderModal");
+    const openOrderBtn = document.getElementById("openOrderBtn");
+    const closeModalBtn = document.getElementById("closeModalBtn");
+    const reservationForm = document.getElementById("reservationForm");
+    const formFeedback = document.getElementById("formFeedback");
+
+    openOrderBtn.addEventListener("click", () => {
+      orderModal.classList.add("show");
+      orderModal.setAttribute("aria-hidden", "false");
+    });
+
+    closeModalBtn.addEventListener("click", () => {
+      orderModal.classList.remove("show");
+      orderModal.setAttribute("aria-hidden", "true");
+    });
+
+    orderModal.addEventListener("click", (e) => {
+      if (e.target === orderModal) {
+        orderModal.classList.remove("show");
+        orderModal.setAttribute("aria-hidden", "true");
+      }
+    });
+
+    reservationForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("guestName").value.trim();
+      const type = document.getElementById("visitType").value;
+      const time = document.getElementById("visitTime").value;
+      formFeedback.textContent = `Thank you, ${name}! Your ${type} request for ${time} has been logged.`;
+      formFeedback.style.display = "block";
+      reservationForm.reset();
+    });
+  </script>
+</body>
+</html>
